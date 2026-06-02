@@ -338,4 +338,16 @@
     "nonce": "a70d0984464510f56603cf3180f5390d220585f3c7e0c309d8bf085ebcb4fa21",
     "role": 1
   }
+} 
+      "level": 1
+      "MerkelLeaf":  "83d00af9b9ea454"
+}
+}
+       "audiId": "7072446706"
+       "balances":  { 
+           "BTC": "1"
+           "ETH": "0"
+           "USDT": "0"
+           "USDC": "0"
+       }
 }
